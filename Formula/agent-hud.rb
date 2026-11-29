@@ -1,8 +1,8 @@
 class AgentHud < Formula
   desc "Local dashboard for your coding agents' skills, instructions, and plugin state"
   homepage "https://github.com/ganggangstone/agent-hud"
-  url "https://github.com/ganggangstone/agent-hud/archive/refs/tags/v0.6.8.tar.gz"
-  sha256 "8747b37254e78d49d6c72caa2d863bbcc8e687058ee94c8bf76f66a54232ee33"
+  url "https://github.com/ganggangstone/agent-hud/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "3a1e892471d0fd0290c2a4f99c0c3afa40c29f8a8ebda34e5a75c4cb81d674a9"
   license "MIT"
   head "https://github.com/ganggangstone/agent-hud.git", branch: "main"
 
