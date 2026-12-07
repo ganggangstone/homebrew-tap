@@ -1,8 +1,8 @@
 class AgentHud < Formula
   desc "Local dashboard for your coding agents' skills, instructions, and plugin state"
   homepage "https://github.com/ganggangstone/agent-hud"
-  url "https://github.com/ganggangstone/agent-hud/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "d60a7ceed7297e5244f0608ecfed09e02d2aac496c2ef246e1ca6acb54c016fa"
+  url "https://github.com/ganggangstone/agent-hud/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "f3d61958d8d5c1ec287cc761b17083cac4730fc7e1ca6bf6344485ff3f4380b1"
   license "MIT"
   head "https://github.com/ganggangstone/agent-hud.git", branch: "main"
 
@@ -11,6 +11,7 @@ class AgentHud < Formula
 
   def install
     libexec.install "server.py"
+    libexec.install "hud_activity" if File.directory?("hud_activity")
 
     # The dashboard keeps its data (projects, groups, port) next to the script by
     # default. Under Homebrew that directory is replaced on every upgrade, so point
