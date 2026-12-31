@@ -1,6 +1,6 @@
 cask "agent-hud-app" do
-  version "0.9.1"
-  sha256 "51d7e4c30fea7c96c5fffe8651cf24cec0cfd28de9c60ccaf1472f2b1766e1b2"
+  version "0.9.2"
+  sha256 "f039dafa2c1fb8d60a0ef1df59f8488a4b2fdf79632737acc547725636a4cc8d"
 
   url "https://github.com/ganggangstone/agent-hud/archive/refs/tags/v#{version}.tar.gz"
   name "Agent HUD"
